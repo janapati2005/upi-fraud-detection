@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files - not committed, regenerate via scripts (see README)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.pt
+
+# Trained model weights - not committed, regenerate via training scripts
+models/*.pkl
+models/*.pt
+
+.DS_Store
